@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarayıcı Oyunları · Semih Kaytaz</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #11131a; color: #e8eaf0; }
+  header { max-width: 960px; margin: 0 auto; padding: 48px 20px 8px; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); }
+  header p { margin: 0; color: #a3a9b8; line-height: 1.5; max-width: 60ch; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  a.kart { display: block; background: #1a1d27; border: 1px solid #262a37; border-radius: 14px; overflow: hidden; color: inherit; text-decoration: none; transition: transform .15s ease, border-color .15s ease; }
+  a.kart:hover, a.kart:focus-visible { transform: translateY(-3px); border-color: #4b6bff; }
+  a.kart img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+  .icerik { padding: 14px 16px 18px; }
+  .icerik h2 { margin: 0 0 6px; font-size: 20px; }
+  .icerik p { margin: 0; color: #a3a9b8; font-size: 15px; line-height: 1.45; }
+  .oyna { display: inline-block; margin-top: 12px; padding: 8px 16px; border-radius: 999px; background: #4b6bff; color: #fff; font-weight: 600; font-size: 14px; }
+  footer { text-align: center; padding: 0 20px 40px; color: #6f7687; font-size: 14px; }
+  footer a { color: #8ea2ff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tarayıcı Oyunları</h1>
+  <p>Grafikleri, sesleri ve müziği tamamen kodla üretilen, mobil uyumlu HTML5 oyunlar. Kurulum yok, tıkla ve oyna.</p>
+</header>
+<main>
+  <a class="kart" href="CamurAvcisi/?lang=tr">
+    <img src="CamurAvcisi/covers/cover-square-800x800.png" alt="Çamur Avcısı kapak görseli">
+    <div class="icerik"><h2>Çamur Avcısı</h2><p>Çamurlu araçları yıka, garajını geliştir.</p><span class="oyna">Oyna</span></div>
+  </a>
+  <a class="kart" href="BagajUstasi/?lang=tr">
+    <img src="BagajUstasi/covers/cover-square-800x800.png" alt="Bagaj Ustası kapak görseli">
+    <div class="icerik"><h2>Bagaj Ustası</h2><p>Çantaları bagaja sığdır: Tetris benzeri yerleştirme bulmacası.</p><span class="oyna">Oyna</span></div>
+  </a>
+  <a class="kart" href="DriftPark/?lang=tr">
+    <img src="DriftPark/covers/cover-square-800x800.png" alt="Drift Park kapak görseli">
+    <div class="icerik"><h2>Drift Park</h2><p>Drift atarak aracı park yerine sok.</p><span class="oyna">Oyna</span></div>
+  </a>
+</main>
+<footer>Kaynak kod: <a href="https://github.com/Semihkytz/tarayici-oyunlari">github.com/Semihkytz/tarayici-oyunlari</a></footer>
+</body>
+</html>
