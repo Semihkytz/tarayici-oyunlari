@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mud Buster Car Wash</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="ui">
+  <div id="hud" class="hidden">
+    <button id="btnPause" class="icon-btn" aria-label="Pause"><i></i><i></i></button>
+    <div class="hud-center">
+      <div class="hud-row"><span id="hudLevel"></span><span id="hudStage"></span></div>
+      <div class="hud-row"><div id="stageDots"></div><div class="bar"><div id="barFill"></div></div></div>
+    </div>
+    <div class="hud-right">
+      <div id="hudTime" class="pill"></div>
+      <div id="hudPar" class="pill small"></div>
+    </div>
+  </div>
+  <div id="hint" class="hidden"></div>
+  <div id="banner"></div>
+
+  <div id="order" class="hidden">
+    <div id="oAvatar" class="avatar"></div>
+    <div class="o-body">
+      <div class="o-top"><b id="oName"></b><span id="oVip" class="vip hidden"></span></div>
+      <div id="oCar" class="o-car"></div>
+      <div id="oReq" class="o-req"></div>
+      <small id="oTip"></small>
+    </div>
+  </div>
+
+  <div id="menu" class="screen hidden">
+    <h1 id="title"></h1>
+    <div class="pill"><span class="coin"></span><span id="menuCoins"></span></div>
+    <button id="btnPlay" class="btn big"></button>
+    <div id="menuLevel" class="sub"></div>
+    <div class="row">
+      <button id="btnGarage" class="btn"></button>
+      <button id="btnShop" class="btn"></button>
+    </div>
+    <button id="btnSound" class="btn ghost"></button>
+  </div>
+
+  <div id="garage" class="screen hidden">
+    <h2 id="garageTitle"></h2>
+    <div class="sub" id="garageSub"></div>
+    <div class="pill"><span class="coin"></span><span id="garageCoins"></span></div>
+    <div id="garageList"></div>
+    <button id="btnGarageBack" class="btn ghost"></button>
+  </div>
+
+  <div id="shop" class="screen hidden">
+    <h2 id="shopTitle"></h2>
+    <div class="pill"><span class="coin"></span><span id="shopCoins"></span></div>
+    <div id="shopList"></div>
+    <button id="btnShopBack" class="btn ghost"></button>
+  </div>
+
+  <div id="complete" class="screen hidden">
+    <div class="card">
+      <h2 id="cTitle"></h2>
+      <div id="stars"><span>★</span><span>★</span><span>★</span></div>
+      <div id="cTime" class="sub"></div>
+      <div id="cRows"></div>
+      <div class="reward"><span class="coin"></span>+<span id="cCoins"></span></div>
+      <button id="btnDouble" class="btn green"></button>
+      <button id="btnNext" class="btn big"></button>
+    </div>
+  </div>
+
+  <div id="pause" class="screen hidden">
+    <div class="card">
+      <h2 id="pTitle"></h2>
+      <button id="btnResume" class="btn big"></button>
+      <button id="btnRestart" class="btn"></button>
+      <button id="btnMenu" class="btn ghost"></button>
+    </div>
+  </div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sdk.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

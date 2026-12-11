@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Drift Park</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui">
+  <div id="hud" class="hidden">
+    <button id="btnPause" class="icon-btn" aria-label="Pause"><i></i><i></i></button>
+    <div class="hud-center">
+      <div class="hud-row"><span id="hudLevel"></span><span id="hudTime">0.0</span><span id="hudCoins" class="coin-txt">0</span></div>
+      <div class="dmg"><b id="hudDmg"></b></div>
+    </div>
+    <button id="btnReset" class="icon-btn" aria-label="Restart">
+      <svg viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z" fill="#fff"/></svg>
+    </button>
+  </div>
+  <div id="tip" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+
+  <div id="menu" class="screen">
+    <h1 id="title"></h1>
+    <div class="row"><div id="menuLevel" class="pill"></div><div id="menuCoins" class="pill coin-txt"></div></div>
+    <button id="btnPlay" class="btn big"></button>
+    <div class="row"><button id="btnMaps" class="btn"></button><button id="btnGarage" class="btn mode"></button></div>
+    <div class="row"><button id="btnSound" class="btn ghost"></button><button id="btnMusic" class="btn ghost"></button></div>
+  </div>
+
+  <div id="maps" class="screen list hidden">
+    <div class="list-head">
+      <button class="icon-btn back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h2 id="mapsTitle"></h2>
+      <div id="mapsStars" class="pill"></div>
+    </div>
+    <div id="mapList" class="list-body"></div>
+  </div>
+
+  <div id="garage" class="screen list hidden">
+    <div class="list-head">
+      <button class="icon-btn back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h2 id="garageTitle"></h2>
+      <div id="garageCoins" class="pill coin-txt"></div>
+    </div>
+    <button id="btnFreeCoins" class="btn green"></button>
+    <div id="carList" class="list-body cars"></div>
+  </div>
+
+  <div id="complete" class="screen hidden">
+    <div class="card">
+      <h2 id="cTitle"></h2>
+      <div id="stars"><span>★</span><span>★</span><span>★</span></div>
+      <div id="cInfo" class="sub center"></div>
+      <div id="cCoins" class="extra coin-txt"></div>
+      <button id="btnDouble" class="btn green"></button>
+      <button id="btnNext" class="btn big"></button>
+      <div class="row"><button id="btnReplay" class="btn ghost dark"></button><button id="btnMapsC" class="btn ghost dark"></button></div>
+    </div>
+  </div>
+
+  <div id="over" class="screen hidden">
+    <div class="card">
+      <h2 id="oTitle"></h2>
+      <div id="oText" class="sub center"></div>
+      <button id="btnRetry" class="btn big"></button>
+      <button id="btnSkip" class="btn green"></button>
+      <button id="btnOverMenu" class="btn ghost dark"></button>
+    </div>
+  </div>
+
+  <div id="pause" class="screen hidden">
+    <div class="card">
+      <h2 id="pTitle"></h2>
+      <div id="pHelp" class="sub center"></div>
+      <button id="btnResume" class="btn green"></button>
+      <button id="btnRestart" class="btn"></button>
+      <button id="btnMenu" class="btn ghost dark"></button>
+    </div>
+  </div>
+</div>
+<script src="js/i18n.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sdk.js"></script>
+<script src="js/data.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
