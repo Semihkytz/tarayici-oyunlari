@@ -2,6 +2,8 @@
 
 Saf HTML/CSS/JavaScript ile yazılmış, **hiç harici dosya kullanmayan** (grafikler, sesler ve müzik tamamen kodla üretilen) mobil uyumlu tarayıcı oyunları. CrazyGames platformu için hazırlandı.
 
+### 🎮 [Tarayıcıda hemen oyna →](https://semihkytz.github.io/tarayici-oyunlari/)
+
 | Çamur Avcısı | Bagaj Ustası | Drift Park |
 |---|---|---|
 | ![Çamur Avcısı](CamurAvcisi/covers/cover-square-800x800.png) | ![Bagaj Ustası](BagajUstasi/covers/cover-square-800x800.png) | ![Drift Park](DriftPark/covers/cover-square-800x800.png) |
